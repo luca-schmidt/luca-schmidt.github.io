@@ -29,9 +29,11 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Machine Learning Scientist for Weather Prediction at the <a href="https://www.dmi.dk/">Danish Meteorological Institute (DMI)</a>. From 2023 to 2026, I was a PhD researcher in the Climate, Energy and Machine Learning Systems and the Methods of Machine Learning research groups at <a href='https://uni-tuebingen.de'>University of Tübingen</a>, as part of the International Max Planck Research School for Intelligent Systems (IMPRS).
+I am a Machine Learning Scientist for Weather Prediction at the <a href="https://www.dmi.dk/">Danish Meteorological Institute (DMI)</a>.
 
-My research lies at the intersection of **Machine Learning** and **Climate Science**. I analyze climate and weather models to better understand local climate change impacts and support decision-making. On the methodological side, I work with deep generative models, e.g., diffusion models, for statistical downscaling and related climate modeling tasks. Furthermore, I am particularly interested in downstream applications such as wind power forecasting.
+From 2023-2026, I was a PhD researcher in the Climate, Energy and Machine Learning Systems and the Methods of Machine Learning research groups at the <a href='https://uni-tuebingen.de'>University of Tübingen</a> and part of the International Max Planck Research School for Intelligent Systems (IMPRS).
+
+During my PhD, I worked at the intersection of **Machine Learning** and **Climate Science**, analyzing climate and weather models to better understand local climate change impacts and support decision-making. Methodologically, I focused on deep generative models, e.g., diffusion models, for statistical downscaling, with downstream applications such as wind power forecasting.
 
 From May to October 2025, I joined Rolnick Lab as a visiting researcher at <a href="https://mila.quebec/">Mila - Quebec Artificial Intelligence Institute
 </a> in Montréal, Canada.
