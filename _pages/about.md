@@ -31,7 +31,7 @@ latest_posts:
 
 I am a Machine Learning Scientist for Weather Prediction at the <a href="https://www.dmi.dk/">Danish Meteorological Institute (DMI)</a>.
 
-From 2023-2026, I was a PhD researcher in the Climate, Energy and Machine Learning Systems and the Methods of Machine Learning research groups at the <a href='https://uni-tuebingen.de'>University of Tübingen</a> and part of the International Max Planck Research School for Intelligent Systems (IMPRS).
+From 2023-2026, I was a PhD researcher in the Climate, Energy and Machine Learning Systems and the Methods of Machine Learning research groups at the <a href='https://uni-tuebingen.de'>University of Tübingen</a> and part of the International Max Planck Research School for Intelligent Systems.
 
 During my PhD, I worked at the intersection of **Machine Learning** and **Climate Science**, analyzing climate and weather models to better understand local climate change impacts and support decision-making. Methodologically, I focused on deep generative models, e.g., diffusion models, for statistical downscaling, with downstream applications such as wind power forecasting.
 
