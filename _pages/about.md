@@ -9,10 +9,10 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>Dept. of Computer Science</p>
-    <p>Maria-von-Linden-Straße 1</p>
-     <p>3.OG/ Level 5, A-544</p>
-    <p>Tübingen, Germany</p>
+    <p>Danish Meteorological Institute</p>
+    <p>Sankt Kjelds Plads 11</p>
+    <p>2100 Copenhagen Ø</p>
+    <p>Denmark</p>
 
   
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -21,7 +21,7 @@ social: true # includes social icons at the bottom of the page
 announcements:
   enabled: true # includes a list of news items
   scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  limit: # leave blank to include all the news in the `_news` folder
 
 latest_posts:
   enabled: false
