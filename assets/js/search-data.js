@@ -415,7 +415,7 @@ ninja.data = [{
           title: 'ML emulators can reduce the high computational costs of climate models, but using...',
           description: "",
           section: "News",},{id: "news-i-ll-be-at-climate-informatics-in-lausanne-presenting-a-poster",
-          title: 'I’ll be at Climate Informatics in Lausanne, presenting a poster',
+          title: 'I’ll be at Climate Informatics in Lausanne, presenting a poster.',
           description: "",
           section: "News",},{id: "news-i-ll-be-at-egu-in-vienna-presenting-two-posters-on-geographical-generalization-and-climate-emulators",
           title: 'I’ll be at EGU in Vienna, presenting two posters on geographical generalization and...',
